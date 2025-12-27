@@ -1,0 +1,60 @@
+# סטודיו נויה — Generative Engine Optimization Map
+
+> A עיצוב פנים business.
+
+---
+
+## Pages
+
+### דף הבית
+https://-1e11cb19.zappy5.app
+סטודיו נויה - מעצבת פנים מקצועית המתמחה בעיצוב פנים יוקרתי ומודרני. שירותי עיצוב פנים לשיפוץ דירה, בתים חדשים ומשרדים.
+
+### שירותים
+https://-1e11cb19.zappy5.app/services
+שירותי עיצוב פנים מקצועיים - מעצבת פנים לשיפוץ דירה, עיצוב בתים חדשים, עיצוב משרדים ועסקים. פתרונות עיצוב מותאמים אישית.
+
+### אודות
+https://-1e11cb19.zappy5.app/about
+סטודיו נויה - מעצבת פנים מקצועית עם ניסיון רב בעיצוב פנים יוקרתי ומודרני. הכירו את הסיפור שלנו, הערכים והגישה המקצועית שלנו.
+
+### צור קשר
+https://-1e11cb19.zappy5.app/contact
+צרו קשר עם סטודיו נויה - מעצבת פנים מקצועית. קבעו פגישת ייעוץ חינם ונתחיל לתכנן את הפרויקט שלכם. זמינים לכל שאלה.
+
+## Legal & Policy
+
+### Privacy Policy
+https://-1e11cb19.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-1e11cb19.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-1e11cb19.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About סטודיו נויה
+סטודיו נויה is a business in the עיצוב פנים industry.
+
+## Target Audience
+- משפצי דירות
+- בעלי בתים יוקרתיים
+- רוכשי בתים חדשים
+- לקוחות עסקיים
+
+## Industry
+עיצוב פנים
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://-1e11cb19.zappy5.app/sitemap.xml
+- **Robots.txt**: https://-1e11cb19.zappy5.app/robots.txt
